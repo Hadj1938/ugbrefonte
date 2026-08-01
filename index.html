@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Université Gaston Berger de Saint-Louis | Site Officiel</title>
+  <meta name="description" content="Site officiel de l'Université Gaston Berger de Saint-Louis du Sénégal. Formations, Recherche, UFR et Vie universitaire.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="assets/logo_ugb.jpg" type="image/x-icon">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="ugb-header-bar">
+    <div class="ugb-logo">
+      <a href="#hero" onclick="ugbScrollTo('hero'); return false;">
+        <img src="assets/logo_ugb.jpg" alt="UNIVERSITÉ GASTON BERGER DE SAINT-LOUIS">
+      </a>
+    </div>
+    <nav class="ugb-nav">
+      <a href="#hero" class="active" onclick="ugbScrollTo('hero'); return false;">Accueil</a>
+      <a href="#formations" onclick="ugbScrollTo('formations'); return false;">Formations</a>
+      <a href="#recherche" onclick="ugbScrollTo('recherche'); return false;">Recherche</a>
+      <a href="#vie-universitaire" onclick="ugbScrollTo('vie-universitaire'); return false;">Vie Universitaire</a>
+    </nav>
+    <a href="#formations" class="ugb-btn-outline" onclick="ugbScrollTo('formations'); return false;">Admissions 2026</a>
+  </header>
+
+  <!-- HERO (Maquette 1) -->
+  <section id="hero" class="ugb-hero">
+    <div class="ugb-container">
+      <div class="ugb-hero-content">
+        <div class="ugb-hero-subtitle">UNIVERSITÉ GASTON BERGER · SAINT-LOUIS</div>
+        <h1 class="ugb-hero-title">Construisons ensemble<br>l'excellence de demain</h1>
+        <p class="ugb-hero-desc">Une université panafricaine tournée vers la recherche, l'innovation et l'excellence académique depuis 1990.</p>
+        <div class="ugb-hero-buttons">
+          <a href="#presentation" class="ugb-btn-primary" onclick="ugbScrollTo('presentation'); return false;">Découvrir l'UGB</a>
+          <a href="#formations" class="ugb-btn-white" onclick="ugbScrollTo('formations'); return false;">Nos Formations</a>
+        </div>
+        <div class="ugb-search-bar">
+          <input type="text" class="ugb-search-input" placeholder="Rechercher une formation, une actualité, un contact...">
+          <button class="ugb-search-btn" onclick="ugbScrollTo('formations'); return false;">OK</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAR (Maquette 1) -->
+  <section class="ugb-stats-bar">
+    <div class="ugb-container">
+      <div class="ugb-stats-grid">
+        <div>
+          <div class="ugb-stat-num">9</div>
+          <div class="ugb-stat-label">UFR</div>
+        </div>
+        <div>
+          <div class="ugb-stat-num">4</div>
+          <div class="ugb-stat-label">Instituts</div>
+        </div>
+        <div>
+          <div class="ugb-stat-num">+16 500</div>
+          <div class="ugb-stat-label">Étudiants</div>
+        </div>
+        <div>
+          <div class="ugb-stat-num">+29</div>
+          <div class="ugb-stat-label">Nationalités</div>
+        </div>
+        <div>
+          <div class="ugb-stat-num">2</div>
+          <div class="ugb-stat-label">Écoles Doctorales</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESENTATION (Maquette 2) -->
+  <section id="presentation" class="ugb-presentation">
+    <div class="ugb-container">
+      <div class="ugb-pres-grid">
+        <div class="ugb-pres-img">
+          <img src="assets/presentation.jpg" alt="Présentation UGB">
+        </div>
+        <div>
+          <div class="ugb-section-header">
+            <span class="ugb-section-tag">QUI SOMMES-NOUS</span>
+            <h2 class="ugb-section-title">Présentation de l'Université</h2>
+          </div>
+          <p class="ugb-pres-text">Fondée en 1990, l'Université Gaston Berger de Saint-Louis forme des générations de cadres et chercheurs reconnus à travers l'Afrique et le monde.</p>
+          <div class="ugb-feature-list">
+            <div class="ugb-feature-item">
+              <div class="ugb-feature-badge">M</div>
+              <div>
+                <h3 class="ugb-feature-title">Mission</h3>
+                <p class="ugb-feature-desc">Éducation de qualité, recherche et innovation</p>
+              </div>
+            </div>
+            <div class="ugb-feature-item">
+              <div class="ugb-feature-badge">V</div>
+              <div>
+                <h3 class="ugb-feature-title">Vision</h3>
+                <p class="ugb-feature-desc">Excellence académique et adaptation au marché</p>
+              </div>
+            </div>
+            <div class="ugb-feature-item">
+              <div class="ugb-feature-badge">V</div>
+              <div>
+                <h3 class="ugb-feature-title">Valeurs</h3>
+                <p class="ugb-feature-desc">Intégrité, Collaboration, Responsabilité sociale</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- UFR & FORMATIONS (Maquette 3) -->
+  <section id="formations" class="ugb-ufr-section">
+    <div class="ugb-container">
+      <div class="ugb-section-header">
+        <span class="ugb-section-tag">SE FORMER À L'UGB</span>
+        <h2 class="ugb-section-title">UFR, Instituts et Écoles</h2>
+      </div>
+      <div class="ugb-tabs">
+        <span class="ugb-tab active">Toutes</span>
+        <span class="ugb-tab">UFR</span>
+        <span class="ugb-tab">Instituts</span>
+        <span class="ugb-tab">Écoles Doctorales</span>
+      </div>
+      <div class="ugb-ufr-grid">
+        <div class="ugb-ufr-card">
+          <img src="assets/ufr_lsh.jpg" alt="LSH">
+          <div class="ugb-ufr-body">
+            <span class="ugb-badge-pill">UFR</span>
+            <h3 class="ugb-ufr-card-title">Lettres et Sciences Humaines</h3>
+            <p class="ugb-ufr-card-desc">a pour projet pédagogique de former des étudiants de haut niveau dans le domaine des Lettres ...</p>
+          </div>
+        </div>
+        <div class="ugb-ufr-card">
+          <img src="assets/ufr_sat.jpg" alt="SAT">
+          <div class="ugb-ufr-body">
+            <span class="ugb-badge-pill">UFR</span>
+            <h3 class="ugb-ufr-card-title">Sciences Appliquées et Technologie</h3>
+            <p class="ugb-ufr-card-desc">mène des activités de formation et de recherche dans le domaine des mathématiques ...</p>
+          </div>
+        </div>
+        <div class="ugb-ufr-card">
+          <img src="assets/ufr_sjp.jpg" alt="SJP">
+          <div class="ugb-ufr-body">
+            <span class="ugb-badge-pill">UFR</span>
+            <h3 class="ugb-ufr-card-title">Sciences Juridiques et Politiques</h3>
+            <p class="ugb-ufr-card-desc">Son offre de formation s'inscrit dans le domaine Droit, Sciences Politiques et Administration ...</p>
+          </div>
+        </div>
+        <div class="ugb-ufr-card">
+          <img src="assets/ufr_sds.jpg" alt="SDS">
+          <div class="ugb-ufr-body">
+            <span class="ugb-badge-pill">UFR</span>
+            <h3 class="ugb-ufr-card-title">Sciences de la Santé</h3>
+            <p class="ugb-ufr-card-desc">La principale mission assignée à l'UFR est d'abord de renforcer le personnel des hôpitaux ....</p>
+          </div>
+        </div>
+        <div class="ugb-ufr-card">
+          <img src="assets/ufr_seg.jpg" alt="SEG">
+          <div class="ugb-ufr-body">
+            <span class="ugb-badge-pill">UFR</span>
+            <h3 class="ugb-ufr-card-title">Sciences Économiques et Gestion</h3>
+            <p class="ugb-ufr-card-desc">a pour mission de préparer ses apprenants aux métiers de l'entreprise</p>
+          </div>
+        </div>
+        <div class="ugb-ufr-card">
+          <img src="assets/ipsl.jpg" alt="IPSL">
+          <div class="ugb-ufr-body">
+            <span class="ugb-badge-pill">INSTITUT</span>
+            <h3 class="ugb-ufr-card-title">Institut Polytechnique (IPSL)</h3>
+            <p class="ugb-ufr-card-desc">est l'école d'ingénieur de l'UGB. Sa mission principale est de participer à la formation ...</p>
+          </div>
+        </div>
+        <div class="ugb-ufr-card">
+          <img src="assets/ufr_sefs.jpg" alt="SEFS">
+          <div class="ugb-ufr-body">
+            <span class="ugb-badge-pill">UFR</span>
+            <h3 class="ugb-ufr-card-title">Sciences de l'Education de la Formation et des Sports (SEFS)</h3>
+            <p class="ugb-ufr-card-desc">assure la formation de cadres des secteurs de l'éducation et du sport ...</p>
+          </div>
+        </div>
+        <div class="ugb-ufr-card">
+          <img src="assets/ufr_crac.jpg" alt="CRAC">
+          <div class="ugb-ufr-body">
+            <span class="ugb-badge-pill">UFR</span>
+            <h3 class="ugb-ufr-card-title">Civilisations, Religions, Arts et Communication (CRAC)</h3>
+            <p class="ugb-ufr-card-desc">Sa création est sous-tendue par la volonté d'approfondir l'africanisation ...</p>
+          </div>
+        </div>
+        <div class="ugb-ufr-card">
+          <img src="assets/ufr_s2ata.jpg" alt="S2ATA">
+          <div class="ugb-ufr-body">
+            <span class="ugb-badge-pill">UFR</span>
+            <h3 class="ugb-ufr-card-title">Sciences Agronomiques de l'Aquaculture et des Technologies Alimentaire (S2ATA)</h3>
+            <p class="ugb-ufr-card-desc">a pour principale mission l'éducation / formation ...</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTUALITES (Maquette 4) -->
+  <section id="actualites" class="ugb-actu-section">
+    <div class="ugb-container">
+      <div class="ugb-actu-header">
+        <h2 class="ugb-section-title">Actualités</h2>
+        <a href="#actualites" class="ugb-actu-link" onclick="ugbScrollTo('actualites'); return false;">Toutes les actualités</a>
+      </div>
+      <div class="ugb-actu-grid">
+        <div class="ugb-actu-main">
+          <img src="assets/actu_fonciere.jpg" alt="Projet recherche">
+          <span class="ugb-badge-pill">À LA UNE</span>
+          <h3 class="ugb-ufr-card-title" style="font-size: 22px;">L'UGB lance un projet de recherche sur la justice foncière au Sénégal</h3>
+          <p class="ugb-ufr-card-desc" style="font-size: 15px;">L'Université Gaston Berger de Saint-Louis a accueilli, ce jeudi 12 juin 2025, l'atelier de lancement du projet de recherche intitulé « Évictions, relocalisations, arrangements fonciers et justice socio-spatiale au Sénégal »</p>
+        </div>
+        <div class="ugb-actu-list">
+          <div class="ugb-actu-item">
+            <img src="assets/actu_culturelle.jpg" alt="Journée culturelle">
+            <div>
+              <div class="ugb-actu-cat">Actualité</div>
+              <h4 class="ugb-actu-item-title">Journée culturelle panafricaine à l'ISEM</h4>
+            </div>
+          </div>
+          <div class="ugb-actu-item">
+            <img src="assets/actu_posters_socio.jpg" alt="POSTERS Sociologie">
+            <div>
+              <div class="ugb-actu-cat">Actualité</div>
+              <h4 class="ugb-actu-item-title">Concours POSTERS Scientifique du Département de Sociologie de l'UGB</h4>
+              <div class="ugb-actu-cat" style="font-size: 11px;">Accueil / Concours POSTERS Scientifique Du de Sociologi...</div>
+            </div>
+          </div>
+          <div class="ugb-actu-item">
+            <img src="assets/actu_posters_laureats.jpg" alt="Meilleurs Posters">
+            <div>
+              <div class="ugb-actu-cat">Actualité</div>
+              <h4 class="ugb-actu-item-title">Concours des Meilleurs Posters : deux étudiants de l'UGB parmi les lauréats</h4>
+              <div class="ugb-actu-cat" style="font-size: 11px;">Accueil / Concours Des Meilleurs Posters : Deux de L'UGB ...</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECHERCHE & INNOVATION (Maquette 5) -->
+  <section id="recherche" class="ugb-recherche-section">
+    <div class="ugb-container">
+      <h2 class="ugb-recherche-title">Recherche & Innovation</h2>
+      <p class="ugb-recherche-subtitle">Laboratoires, écoles doctorales et centres d'excellence au service du développement.</p>
+      <div class="ugb-recherche-grid">
+        <div class="ugb-recherche-card">
+          <div class="ugb-recherche-num">2</div>
+          <div class="ugb-recherche-card-sub">Écoles Doctorales</div>
+          <div class="ugb-recherche-card-text">Formation doctorale pluridisciplinaire et encadrement scientifique de haut niveau.</div>
+        </div>
+        <div class="ugb-recherche-card">
+          <div class="ugb-recherche-num">+15</div>
+          <div class="ugb-recherche-card-sub">Laboratoires</div>
+          <div class="ugb-recherche-card-text">Des unités de recherche actives œuvrant les sciences, les technologies et les sciences sociales.</div>
+        </div>
+        <div class="ugb-recherche-card">
+          <div class="ugb-recherche-num" style="font-size:26px;">CEA-MITIC</div>
+          <div class="ugb-recherche-card-sub">Centre d'excellence</div>
+          <div class="ugb-recherche-card-text">Centre d’Excellence Africain en Mathématiques, Informatique et TIC, référence régionale en recherche numérique.</div>
+        </div>
+        <div class="ugb-recherche-card">
+          <div class="ugb-recherche-num" style="font-size:26px;">D2RI</div>
+          <div class="ugb-recherche-card-sub">Direction Recherche & Coopération</div>
+          <div class="ugb-recherche-card-text">Coordonne les partenariats scientifiques et accompagne la valorisation des résultats de recherche.</div>
+        </div>
+      </div>
+      <div>
+        <a href="#recherche" class="ugb-btn-beige" onclick="ugbScrollTo('recherche'); return false;">Voir les publications &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIE UNIVERSITAIRE & PARTENAIRES (Maquette 6) -->
+  <section id="vie-universitaire" class="ugb-vie-section">
+    <div class="ugb-container">
+      <div class="ugb-section-header">
+        <span class="ugb-section-tag">AU-DELÀ DES COURS</span>
+        <h2 class="ugb-section-title">Vie Universitaire</h2>
+      </div>
+      <div class="ugb-vie-img-grid">
+        <img src="assets/vie_logement.jpg" alt="Logement">
+        <img src="assets/vie_restauration.jpg" alt="Restauration">
+        <img src="assets/vie_sport.jpg" alt="Sport">
+        <img src="assets/vie_sante.jpg" alt="Santé">
+      </div>
+      <div class="ugb-pills-grid">
+        <div class="ugb-pill-box">Logement & résidences</div>
+        <div class="ugb-pill-box">Restauration (CROUS)</div>
+        <div class="ugb-pill-box">Sport & associations</div>
+        <div class="ugb-pill-box">Santé & bien-être</div>
+        <div class="ugb-pill-box">Bourses & aides</div>
+        <div class="ugb-pill-box">Clubs culturels</div>
+      </div>
+
+      <div class="ugb-section-header" style="margin-top:60px;">
+        <h2 class="ugb-section-title">Partenaires</h2>
+      </div>
+      <div class="ugb-partner-grid">
+        <div class="ugb-partner-box">Gouvernement du Sénégal</div>
+        <div class="ugb-partner-box">Ministère de l'Enseignement Supérieur, de la Recherche et de l'Innovation</div>
+        <div class="ugb-partner-box">Entreprises publiques et privées</div>
+        <div class="ugb-partner-box">Organisations non gouvernementales (ONG)</div>
+        <div class="ugb-partner-box">Agences des Nations Unies</div>
+        <div class="ugb-partner-box">Union Européenne (UE)</div>
+        <div class="ugb-partner-box">Établissements d'enseignement supérieur à l'étranger</div>
+        <div class="ugb-partner-box">Fondations internationales</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER & NEWSLETTER (Maquette 7) -->
+  <footer id="footer" class="ugb-footer">
+    <div class="ugb-container">
+      <div class="ugb-newsletter-card">
+        <div class="ugb-newsletter-title">Restez informé &mdash; Newsletter UGB</div>
+        <div class="ugb-newsletter-form">
+          <input type="email" class="ugb-newsletter-input" placeholder="Votre adresse e-mail">
+          <button class="ugb-newsletter-btn" onclick="alert('Merci pour votre inscription !')">S'inscrire</button>
+        </div>
+      </div>
+
+      <div class="ugb-footer-cols">
+        <div class="ugb-footer-col">
+          <h4>L'Université</h4>
+          <ul>
+            <li><a href="#presentation" onclick="ugbScrollTo('presentation'); return false;">A propos</a></li>
+            <li><a href="#presentation" onclick="ugbScrollTo('presentation'); return false;">Mot du Recteur</a></li>
+            <li><a href="#presentation" onclick="ugbScrollTo('presentation'); return false;">Gouvernance</a></li>
+            <li><a href="#presentation" onclick="ugbScrollTo('presentation'); return false;">Recrutement</a></li>
+          </ul>
+        </div>
+        <div class="ugb-footer-col">
+          <h4>Formations</h4>
+          <ul>
+            <li><a href="#formations" onclick="ugbScrollTo('formations'); return false;">Toutes les UFR</a></li>
+            <li><a href="#formations" onclick="ugbScrollTo('formations'); return false;">Admissions</a></li>
+            <li><a href="#formations" onclick="ugbScrollTo('formations'); return false;">Préinscription</a></li>
+            <li><a href="#formations" onclick="ugbScrollTo('formations'); return false;">Bourses</a></li>
+          </ul>
+        </div>
+        <div class="ugb-footer-col">
+          <h4>Ressources</h4>
+          <ul>
+            <li><a href="#recherche" onclick="ugbScrollTo('recherche'); return false;">Bibliothèque</a></li>
+            <li><a href="#recherche" onclick="ugbScrollTo('recherche'); return false;">UGB Numérique</a></li>
+            <li><a href="#recherche" onclick="ugbScrollTo('recherche'); return false;">Recherche</a></li>
+            <li><a href="#recherche" onclick="ugbScrollTo('recherche'); return false;">Publications</a></li>
+          </ul>
+        </div>
+        <div class="ugb-footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:dcm@ugb.edu.sn">dcm@ugb.edu.sn</a></li>
+            <li><a href="#footer" onclick="ugbScrollTo('footer'); return false;">BP 234, Saint-Louis</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ugb-social-row">
+        <div class="ugb-social-icon">f</div>
+        <div class="ugb-social-icon">X</div>
+        <div class="ugb-social-icon">in</div>
+        <div class="ugb-social-icon">&#9654;</div>
+        <div class="ugb-social-icon">&#128247;</div>
+      </div>
+
+      <div class="ugb-copyright">
+        &copy; 2026 Université Gaston Berger &mdash; Mentions légales &middot; Politique de confidentialité
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
